@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Photo from "../Photo";
+import NatureScene from "../illustrations/NatureScene";
 import { useT } from "../LanguageProvider";
 
 export default function Hero() {
@@ -12,12 +12,9 @@ export default function Hero() {
       id="top"
       className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden bg-paper"
     >
-      <Photo
-        id="waldHero"
-        alt={t.hero.imageAlt}
-        sizes="100vw"
-        priority
-        className="absolute inset-0 h-full w-full object-cover"
+      <NatureScene
+        label={t.hero.imageAlt}
+        className="absolute inset-0 h-full w-full"
       />
 
       {/* Light wash so the headline stays readable while the picture keeps its

@@ -44,7 +44,7 @@ const de = {
     primaryCta: "Was wir tun",
     secondaryCta: "ARGUS kennenlernen",
     imageAlt:
-      "Weiter Blick über Nadelwald, dahinter ein breites Flussbett, offene Berghänge und schneebedeckte Gipfel unter hohem, hellem Himmel",
+      "Illustrierte Landschaft: Mischwald an beiden Seiten, dazwischen offenes Wiesenland mit einzelnen Bäumen, ein Bach und sanfte Hügel unter hellem Himmel",
   },
 
   /* 1 — Was wir tun */
@@ -452,7 +452,7 @@ const en: Dictionary = {
     primaryCta: "What we do",
     secondaryCta: "Meet ARGUS",
     imageAlt:
-      "A wide view across conifer forest towards a broad riverbed, open mountain slopes and snow-capped peaks under a high, bright sky",
+      "Illustrated landscape: mixed woodland on both sides, open meadowland with scattered trees between them, a stream and gentle hills under a bright sky",
   },
 
   what: {
