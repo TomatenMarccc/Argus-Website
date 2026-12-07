@@ -39,23 +39,23 @@ const de = {
 
   hero: {
     eyebrow: "Artemis Civil Systems",
-    slogan: "Dem Wald eine Stimme geben.",
-    lead: "Wir entwickeln Systeme, die Lebensräume vor Ort erfassen — und aus den Messwerten ein verständliches Bild davon machen, wie sich ein Bestand über die Zeit verändert.",
+    slogan: "Natur messbar machen.",
+    lead: "Wir sind ein Technologieunternehmen für Umweltmonitoring. Wir erfassen Daten in Wäldern und anderen Naturflächen und machen daraus ein verständliches Bild davon, wie sich ein Lebensraum über die Zeit verändert.",
     primaryCta: "Was wir tun",
     secondaryCta: "ARGUS kennenlernen",
     imageAlt:
-      "Weiter Blick über einen dichten Wald, dahinter ein Flusstal und Berge unter hohem, hellem Himmel",
+      "Weiter Blick über Nadelwald, dahinter ein breites Flussbett, offene Berghänge und schneebedeckte Gipfel unter hohem, hellem Himmel",
   },
 
   /* 1 — Was wir tun */
   what: {
-    eyebrow: "Umwelt- und Lebensraumdaten",
-    title: "Wir machen Lebensräume messbar.",
-    lead: "Artemis Civil Systems erfasst, verarbeitet und erschließt Umweltdaten. Unser Ziel ist eine belastbare Datengrundlage, mit der sich Veränderungen in einem Lebensraum früh erkennen und über die Zeit vergleichen lassen.",
+    eyebrow: "Umweltmonitoring",
+    title: "Technologie für das Monitoring von Wald- und Naturflächen.",
+    lead: "Artemis Civil Systems entwickelt Technologie, um Umweltdaten zu erfassen, auszuwerten und nutzbar zu machen. Unser Ziel ist, Wald- und Naturflächen durch Datenerfassung besser zu verstehen und Veränderungen sichtbar zu machen — als Beitrag zu ihrem langfristigen Erhalt.",
     pillars: [
       {
         title: "Erfassen",
-        body: "Messwerte dort aufnehmen, wo sie entstehen: im Bestand, unter dem Kronendach, statt nur aus der Distanz.",
+        body: "Messwerte dort aufnehmen, wo sie entstehen: auf der Fläche selbst, statt nur aus der Distanz.",
       },
       {
         title: "Auswerten",
@@ -63,7 +63,7 @@ const de = {
       },
       {
         title: "Vergleichen",
-        body: "Dieselben Wege wiederholt erfassen. Erst dadurch wird aus Momentaufnahmen eine sichtbare Entwicklung.",
+        body: "Dieselben Strecken wiederholt erfassen. Erst dadurch wird aus Momentaufnahmen eine sichtbare Entwicklung.",
       },
       {
         title: "Bauen",
@@ -75,25 +75,25 @@ const de = {
   value: {
     eyebrow: "Warum das zählt",
     title: "Ein Lebensraum ist mehr als seine Fläche.",
-    lead: "Wald ist Lebensraum, Klimapuffer, Wasserspeicher und Rückzugsort zugleich — oft alles auf derselben Fläche. Wer ihn erhalten will, muss wissen, wie es ihm geht.",
+    lead: "Ob Wald, Moor, Wiese oder Gewässerrand: Naturflächen sind Lebensraum, Klimapuffer, Wasserspeicher und Rückzugsort zugleich — oft alles auf derselben Fläche. Wer sie erhalten will, muss wissen, wie es ihnen geht.",
     photoAlt:
       "Drei Menschen wandern auf einem schmalen Pfad durch einen hellen, frühlingsgrünen Laubwald",
     items: [
       {
         title: "Lebensraum und Biodiversität",
-        body: "Vom Moos am Wegrand bis zur Krone: ein dicht verwobenes Netz aus Pflanzen, Pilzen, Insekten und Tieren. Viele Arten kommen ausschließlich hier vor.",
+        body: "Vom Moos am Wegrand bis zur Baumkrone: ein dicht verwobenes Netz aus Pflanzen, Pilzen, Insekten und Tieren. Viele Arten sind auf genau einen Lebensraum angewiesen.",
       },
       {
         title: "Klima und Umwelt",
-        body: "Wälder speichern Kohlenstoff, kühlen ihre Umgebung, filtern Luft und halten Wasser in der Landschaft. Ihre Wirkung reicht weit über die eigene Fläche hinaus.",
+        body: "Naturflächen speichern Kohlenstoff, kühlen ihre Umgebung, filtern Luft und halten Wasser in der Landschaft. Ihre Wirkung reicht weit über die eigene Fläche hinaus.",
       },
       {
         title: "Gesundheit und Erholung",
-        body: "Ein Spaziergang zwischen Bäumen senkt nachweislich Stress. Für viele Menschen ist der Wald der nächstgelegene Ort, an dem der Alltag leiser wird.",
+        body: "Zeit draußen senkt nachweislich Stress. Für viele Menschen ist die nächste Naturfläche der Ort, an dem der Alltag leiser wird.",
       },
       {
         title: "Persönliche Bedeutung",
-        body: "Buden bauen, Pilze suchen, der erste Schnee zwischen den Stämmen: für die meisten von uns hängen die frühesten Erinnerungen an einem Stück Wald.",
+        body: "Buden bauen, Pilze suchen, der erste Schnee zwischen den Stämmen: für die meisten von uns hängen die frühesten Erinnerungen an einem Stück Natur.",
       },
     ],
   },
@@ -101,23 +101,23 @@ const de = {
   threats: {
     eyebrow: "Was sich verändert",
     title: "Lebensräume verändern sich schneller, als wir hinsehen können.",
-    lead: "Trockenheit, Hitze, Schädlinge und Extremwetter können den Zustand eines Bestands innerhalb weniger Saisons verändern. Das Schwierige daran: Die meisten dieser Veränderungen fangen klein an.",
+    lead: "Trockenheit, Hitze, Schädlinge und Extremwetter können den Zustand einer Fläche innerhalb weniger Saisons verändern. Das Schwierige daran: Die meisten dieser Veränderungen fangen klein an.",
     items: [
       {
         title: "Trockenheit",
-        body: "Längere Trockenphasen und veränderte Niederschlagsmuster setzen die Wasserversorgung der Bestände unter Druck.",
+        body: "Längere Trockenphasen und veränderte Niederschlagsmuster setzen den Wasserhaushalt ganzer Flächen unter Druck.",
       },
       {
-        title: "Waldbrände",
+        title: "Brände",
         body: "Trockenes Material am Boden und heiße Sommer erhöhen die Wahrscheinlichkeit, dass aus einem Funken ein Feuer wird.",
       },
       {
         title: "Schädlinge",
-        body: "Geschwächte Bäume sind anfälliger. Befall breitet sich häufig aus, bevor er von außen sichtbar wird.",
+        body: "Geschwächte Pflanzen sind anfälliger. Befall breitet sich häufig aus, bevor er von außen sichtbar wird.",
       },
       {
         title: "Sturmschäden",
-        body: "Extremwetter hinterlässt Lücken im Bestand — und diese Lücken verändern Licht, Wind und Feuchte für alles, was übrig bleibt.",
+        body: "Extremwetter reißt Lücken in eine Fläche — und diese Lücken verändern Licht, Wind und Feuchte für alles, was übrig bleibt.",
       },
       {
         title: "Verlust von Biodiversität",
@@ -125,19 +125,19 @@ const de = {
       },
     ],
     outro:
-      "Nichts davon ist aussichtslos. Je früher eine Veränderung auffällt, desto mehr Möglichkeiten bleiben — und genau dort setzen wir an.",
+      "Nichts davon ist aussichtslos. Je früher eine Veränderung auffällt, desto mehr Möglichkeiten bleiben. Wir sind überzeugt, dass es dafür Technologie und eine belastbare Datengrundlage braucht — genau dort setzen wir an.",
   },
 
   /* 2 — Data Collection */
   collection: {
     eyebrow: "Datenerfassung",
-    title: "Daten entstehen dort, wo der Lebensraum ist.",
-    lead: "Umweltdaten entstehen auf mehreren Ebenen — von der Satellitenübersicht bis zur Messung direkt am Boden. Jede für sich zeigt nur einen Ausschnitt.",
+    title: "Daten entstehen dort, wo die Fläche ist.",
+    lead: "Umweltdaten entstehen auf mehreren Ebenen — von der Satellitenübersicht bis zur Messung direkt am Boden. Jede für sich zeigt nur einen Ausschnitt einer Fläche.",
     gapTitle: "Die Ebenen, die zusammengehören",
     gap: [
       { title: "Satellit", body: "liefert die Übersicht über große Flächen und den Blick über die Zeit." },
       { title: "Luftbild und Drohne", body: "zeigen Kronendach und Bestandsstruktur von oben." },
-      { title: "Boden", body: "erfasst Messwerte unter dem Kronendach — dort, wo der Blick von oben endet." },
+      { title: "Boden", body: "erfasst Messwerte auf der Fläche selbst — dort, wo der Blick von oben endet." },
       { title: "Feste Sensoren", body: "liefern durchgehende Zeitreihen an ausgewählten Punkten." },
       { title: "Begehung", body: "bringt die fachliche Einordnung, die keine Messung ersetzt." },
     ],
@@ -145,8 +145,8 @@ const de = {
       "Keine dieser Ebenen genügt für sich allein. Unser Ziel ist, sie zu einer gemeinsamen, vergleichbaren Datengrundlage zusammenzuführen. Heute erfassen wir davon die Ebene am Boden.",
     whatTitle: "Was wir erfassen",
     what: [
-      { label: "Bild", value: "Georeferenzierte Aufnahmen des Bestands" },
-      { label: "Akustik", value: "Tonaufnahmen unter dem Kronendach" },
+      { label: "Bild", value: "Georeferenzierte Aufnahmen der Fläche" },
+      { label: "Akustik", value: "Tonaufnahmen vor Ort" },
       { label: "Mikroklima", value: "Temperatur, Luftfeuchte und Luftdruck" },
       { label: "Luftqualität", value: "VOC-Index, Gaswiderstand, CO₂ und Feinstaub" },
       { label: "Licht", value: "Helligkeit als Lux-Wert" },
@@ -189,14 +189,14 @@ const de = {
   technology: {
     eyebrow: "Technologie",
     title: "Die Systeme dahinter bauen wir selbst.",
-    lead: "Damit Daten vergleichbar werden, muss die Erfassung verlässlich sein. Deshalb entwickeln wir die Systeme dafür selbst — offen angelegt, damit weitere Erfassungswege hinzukommen können, ohne dass die Auswertung dahinter neu entworfen werden muss.",
+    lead: "Damit Daten vergleichbar werden, muss die Erfassung verlässlich sein. Deshalb entwickeln wir die Systeme dafür selbst — Hardware, Software und Datenpipeline. Offen angelegt, damit weitere Erfassungswege hinzukommen können, ohne dass die Auswertung dahinter neu entworfen werden muss.",
     argusTitle: "ARGUS",
     argusRole: "Mobile Datenerfassung",
     argusBody:
-      "Unsere derzeit eingesetzte Plattform zur Datenerfassung. ARGUS fährt auf bestehenden, freigegebenen Wegen und erfasst die Messwerte direkt vor Ort — ohne neue Wege anzulegen und ohne den Bestand zu stören.",
+      "Unsere derzeit eingesetzte Plattform zur Datenerfassung. ARGUS fährt auf bestehenden, freigegebenen Wegen und erfasst die Messwerte direkt vor Ort — ohne neue Wege anzulegen und ohne die Fläche zu stören.",
     argusPoints: [
       "Nutzt vorhandene Wege statt neuer Trassen",
-      "Erfasst Messwerte unter dem Kronendach",
+      "Erfasst Messwerte direkt auf der Fläche",
       "Ordnet jede Messung eindeutig einem Ort zu",
       "Wiederholbar, damit Veränderungen vergleichbar werden",
     ],
@@ -233,12 +233,12 @@ const de = {
       pilot: {
         period: "Saison 2027",
         title: "Begleiteter Pilotbetrieb",
-        body: "Flächen befahren, Ergebnisse in ATHENE bereitstellen und den Nutzen gemeinsam mit Partnern prüfen.",
+        body: "Flächen befahren, Ergebnisse in ATHENE bereitstellen und den Nutzen im realen Einsatz prüfen.",
       },
       angebot: {
         period: "Ab 2027/2028",
         title: "Standardisiertes Angebot",
-        body: "Ein einheitliches Jahresangebot mit regelmäßigen Erhebungen, abgeleitet aus dem nachgewiesenen Bedarf.",
+        body: "Ein wiederholbares Monitoring-Angebot mit regelmäßigen Erhebungen, abgeleitet aus dem nachgewiesenen Bedarf.",
       },
     },
   },
@@ -246,7 +246,7 @@ const de = {
   team: {
     eyebrow: "Wer wir sind",
     title: "Meet our Team",
-    lead: "Wir sind drei duale Wirtschaftsinformatikstudenten aus Stuttgart. Jeder von uns hat einen etwas anderen persönlichen Bezug zum Wald. Was uns verbindet, ist die Motivation, etwas zu seinem langfristigen Erhalt beizutragen.",
+    lead: "Wir sind drei duale Wirtschaftsinformatikstudenten aus Stuttgart. Der Wald hat uns zusammengebracht — jeder von uns hat einen etwas anderen persönlichen Bezug dazu. Unser Anliegen ist inzwischen größer: mit Technologie und guten Daten dazu beizutragen, dass Natur langfristig erhalten bleibt.",
     groupPhotoAlt:
       "Simon, Marc und Selina im Studio, alle in dunklen Poloshirts mit dem Artemis-Logo",
     profileCta: "Profil ansehen",
@@ -301,14 +301,14 @@ const de = {
   contact: {
     eyebrow: "Kontakt",
     title: "Schreib uns.",
-    lead: "Fragen zu unserer Arbeit, zu unseren Daten oder zu einer möglichen Zusammenarbeit? Wir freuen uns über jede Nachricht.",
+    lead: "Fragen zu unserer Technologie, zu unseren Daten oder zu einer möglichen Zusammenarbeit? Wir freuen uns über jede Nachricht.",
     emailLabel: "E-Mail",
     location: "Stuttgart, Deutschland",
   },
 
   footer: {
     tagline:
-      "Systeme zur Erfassung und Auswertung von Umwelt- und Lebensraumdaten.",
+      "Technologie für das Monitoring von Wald- und Naturflächen.",
     columnsTitle: { site: "Seite", project: "Projekt", legal: "Rechtliches" },
     imprint: "Impressum",
     rights: "Alle Rechte vorbehalten.",
@@ -320,7 +320,7 @@ const de = {
     eyebrow: "Datenerfassung",
     title: "ARGUS",
     expansion: "Autonomous Reconnaissance Ground Utilization System",
-    lead: "ARGUS ist unsere derzeit eingesetzte Plattform zur Datenerfassung: ein Bodenfahrzeug, das auf freigegebenen Wegen fährt und dort georeferenzierte Bilddaten sowie Klima-, Luft-, Licht- und Audiodaten unter dem Kronendach erfasst.",
+    lead: "ARGUS ist unsere derzeit eingesetzte Plattform zur Datenerfassung: ein Bodenfahrzeug, das auf freigegebenen Wegen fährt und dort georeferenzierte Bilddaten sowie Klima-, Luft-, Licht- und Audiodaten direkt auf der Fläche erfasst.",
     contextTitle: "Ein Werkzeug, nicht der Zweck",
     contextBody:
       "ARGUS ist ein Instrument innerhalb des größeren Artemis-Ökosystems. Der Kern unserer Arbeit ist die Datengrundlage: erfassen, auswerten, vergleichbar machen. ARGUS ist der Weg, auf dem diese Daten heute entstehen — die Auswertung ist bewusst davon getrennt, damit weitere Erfassungswege ergänzt werden können.",
@@ -394,7 +394,7 @@ const de = {
       { label: "Feldtests", state: "Als Nächstes", body: "Zuverlässigkeit und Einsatz im realen Bestand werden geprüft: Fahrzeug, Sensorik, Datenpipeline und Ablauf." },
     ],
     ctaTitle: "Fragen zum System?",
-    ctaBody: "Ob Forstbetrieb, Forschung oder einfach Interesse an dem, was wir bauen — schreib uns gern.",
+    ctaBody: "Wenn dich interessiert, wie wir Daten erfassen und auswerten, schreib uns gern.",
     ctaButton: "Kontakt aufnehmen",
   },
 
@@ -447,22 +447,22 @@ const en: Dictionary = {
 
   hero: {
     eyebrow: "Artemis Civil Systems",
-    slogan: "Giving the forest a voice.",
-    lead: "We build systems that record habitats on the ground — and turn the readings into a clear picture of how a stand changes over time.",
+    slogan: "Making nature measurable.",
+    lead: "We are a technology company for environmental monitoring. We record data in forests and other natural areas and turn it into a clear picture of how a habitat changes over time.",
     primaryCta: "What we do",
     secondaryCta: "Meet ARGUS",
     imageAlt:
-      "A wide view across dense forest towards a river valley and mountains under a high, bright sky",
+      "A wide view across conifer forest towards a broad riverbed, open mountain slopes and snow-capped peaks under a high, bright sky",
   },
 
   what: {
-    eyebrow: "Environmental data",
-    title: "We make habitats measurable.",
-    lead: "Artemis Civil Systems records, processes and opens up environmental data. Our aim is a dependable body of data that makes change in a habitat visible early and comparable over time.",
+    eyebrow: "Environmental monitoring",
+    title: "Technology for monitoring forests and natural areas.",
+    lead: "Artemis Civil Systems builds technology to record, analyse and make use of environmental data. Our aim is to understand forests and natural areas better through data, and to make change visible — as a contribution to preserving them in the long term.",
     pillars: [
       {
         title: "Record",
-        body: "Taking readings where they arise: within the stand, beneath the canopy, rather than only from a distance.",
+        body: "Taking readings where they arise: on the ground itself, rather than only from a distance.",
       },
       {
         title: "Analyse",
@@ -482,25 +482,25 @@ const en: Dictionary = {
   value: {
     eyebrow: "Why it matters",
     title: "A habitat is more than its area.",
-    lead: "Forest is habitat, climate buffer, water store and refuge all at once — often on the very same ground. Preserving it means knowing how it is doing.",
+    lead: "Woodland, bog, meadow or riverbank: natural areas are habitat, climate buffer, water store and refuge all at once — often on the very same ground. Preserving them means knowing how they are doing.",
     photoAlt:
       "Three people walking a narrow path through a bright, spring-green deciduous wood",
     items: [
       {
         title: "Habitat and biodiversity",
-        body: "From the moss at the path's edge to the canopy: a densely woven network of plants, fungi, insects and animals. Many species live nowhere else.",
+        body: "From the moss at the path's edge to the treetops: a densely woven network of plants, fungi, insects and animals. Many species depend on one habitat alone.",
       },
       {
         title: "Climate and environment",
-        body: "Forests store carbon, cool their surroundings, filter air and hold water in the landscape. Their effect reaches well beyond their own boundaries.",
+        body: "Natural areas store carbon, cool their surroundings, filter air and hold water in the landscape. Their effect reaches well beyond their own boundaries.",
       },
       {
         title: "Health and recreation",
-        body: "A walk among trees measurably lowers stress. For many people the forest is the nearest place where everyday life gets quieter.",
+        body: "Time outdoors measurably lowers stress. For many people the nearest patch of nature is where everyday life gets quieter.",
       },
       {
         title: "Personal meaning",
-        body: "Building dens, hunting for mushrooms, the first snow between the trunks: for most of us, the earliest memories are tied to a patch of woodland.",
+        body: "Building dens, hunting for mushrooms, the first snow between the trunks: for most of us, the earliest memories are tied to a patch of nature.",
       },
     ],
   },
@@ -508,27 +508,27 @@ const en: Dictionary = {
   threats: {
     eyebrow: "What is changing",
     title: "Habitats change faster than we can look.",
-    lead: "Drought, heat, pests and extreme weather can change the condition of a stand within a few seasons. The difficult part: most of these changes start small.",
+    lead: "Drought, heat, pests and extreme weather can change the condition of an area within a few seasons. The difficult part: most of these changes start small.",
     items: [
-      { title: "Drought", body: "Longer dry spells and shifting rainfall patterns put the water supply of entire stands under pressure." },
-      { title: "Wildfire", body: "Dry material on the ground and hot summers raise the odds that a single spark becomes a fire." },
-      { title: "Pests", body: "Weakened trees are more vulnerable. Infestations often spread before anything is visible from the outside." },
-      { title: "Storm damage", body: "Extreme weather leaves gaps in the stand — and those gaps change light, wind and moisture for everything left standing." },
+      { title: "Drought", body: "Longer dry spells and shifting rainfall patterns put the water balance of entire areas under pressure." },
+      { title: "Fire", body: "Dry material on the ground and hot summers raise the odds that a single spark becomes a fire." },
+      { title: "Pests", body: "Weakened plants are more vulnerable. Infestations often spread before anything is visible from the outside." },
+      { title: "Storm damage", body: "Extreme weather tears gaps in an area — and those gaps change light, wind and moisture for everything left standing." },
       { title: "Loss of biodiversity", body: "When one part of the fabric drops out, the balance shifts. Species diversity is usually lost quietly rather than suddenly." },
     ],
     outro:
-      "None of this is hopeless. The earlier a change is noticed, the more options remain — and that is exactly where our work begins.",
+      "None of this is hopeless. The earlier a change is noticed, the more options remain. We are convinced that this takes technology and a dependable body of data — and that is exactly where our work begins.",
   },
 
   collection: {
     eyebrow: "Data collection",
-    title: "Data arises where the habitat is.",
+    title: "Data arises where the area is.",
     lead: "Environmental data arises on several layers — from the satellite overview down to readings taken on the ground. Each on its own shows only a fragment.",
     gapTitle: "The layers that belong together",
     gap: [
       { title: "Satellite", body: "gives the overview of large areas and the view across time." },
       { title: "Aerial and drone", body: "show the canopy and the structure of the stand from above." },
-      { title: "Ground level", body: "records readings beneath the canopy — where the view from above ends." },
+      { title: "Ground level", body: "records readings on the area itself — where the view from above ends." },
       { title: "Fixed sensors", body: "provide continuous time series at selected points." },
       { title: "Field survey", body: "brings the expert judgement no measurement replaces." },
     ],
@@ -536,8 +536,8 @@ const en: Dictionary = {
       "None of these layers is sufficient on its own. Our goal is to bring them together into one comparable body of data. Today we record the ground layer ourselves.",
     whatTitle: "What we record",
     what: [
-      { label: "Imagery", value: "Georeferenced captures of the stand" },
-      { label: "Acoustics", value: "Audio recordings beneath the canopy" },
+      { label: "Imagery", value: "Georeferenced captures of the area" },
+      { label: "Acoustics", value: "Audio recordings on site" },
       { label: "Microclimate", value: "Temperature, humidity and air pressure" },
       { label: "Air quality", value: "VOC index, gas resistance, CO₂ and particulates" },
       { label: "Light", value: "Brightness in lux" },
@@ -565,14 +565,14 @@ const en: Dictionary = {
   technology: {
     eyebrow: "Technology",
     title: "We build the systems behind it ourselves.",
-    lead: "For data to be comparable, collection has to be dependable. So we build the systems for it ourselves — laid out openly, so that further collection methods can be added without redesigning the analysis behind them.",
+    lead: "For data to be comparable, collection has to be dependable. So we build the systems for it ourselves — hardware, software and data pipeline. Laid out openly, so that further collection methods can be added without redesigning the analysis behind them.",
     argusTitle: "ARGUS",
     argusRole: "Mobile data collection",
     argusBody:
-      "Our currently deployed data collection platform. ARGUS travels existing, approved routes and records readings on site — without cutting new routes and without disturbing the stand.",
+      "Our currently deployed data collection platform. ARGUS travels existing, approved routes and records readings on site — without cutting new routes and without disturbing the area.",
     argusPoints: [
       "Uses existing routes rather than new tracks",
-      "Records readings beneath the canopy",
+      "Records readings on the area itself",
       "Ties every measurement to a precise location",
       "Repeatable, so that change becomes comparable",
     ],
@@ -608,12 +608,12 @@ const en: Dictionary = {
       pilot: {
         period: "2027 season",
         title: "Supported pilot operation",
-        body: "Covering sites, providing results in ATHENE and establishing the value together with partners.",
+        body: "Covering sites, providing results in ATHENE and establishing the value in real deployment.",
       },
       angebot: {
         period: "From 2027/2028",
         title: "Standardised offering",
-        body: "A consistent annual offering with regular surveys, derived from demonstrated demand.",
+        body: "A repeatable monitoring offering with regular surveys, derived from demonstrated demand.",
       },
     },
   },
@@ -621,7 +621,7 @@ const en: Dictionary = {
   team: {
     eyebrow: "Who we are",
     title: "Meet our Team",
-    lead: "We are three work-study business informatics students from Stuttgart. Each of us has a slightly different personal connection to the forest. What we share is the motivation to contribute something to its long-term survival.",
+    lead: "We are three work-study business informatics students from Stuttgart. The forest brought us together — each of us has a slightly different personal connection to it. Our concern has since grown wider: using technology and good data to help nature survive in the long term.",
     groupPhotoAlt:
       "Simon, Marc and Selina in the studio, all wearing dark polo shirts with the Artemis logo",
     profileCta: "View profile",
@@ -674,13 +674,13 @@ const en: Dictionary = {
   contact: {
     eyebrow: "Contact",
     title: "Get in touch.",
-    lead: "Questions about our work, our data, or working together? We are glad to hear from you.",
+    lead: "Questions about our technology, our data, or working together? We are glad to hear from you.",
     emailLabel: "Email",
     location: "Stuttgart, Germany",
   },
 
   footer: {
-    tagline: "Systems for recording and analysing environmental and habitat data.",
+    tagline: "Technology for monitoring forests and natural areas.",
     columnsTitle: { site: "Site", project: "Project", legal: "Legal" },
     imprint: "Legal notice",
     rights: "All rights reserved.",
@@ -692,7 +692,7 @@ const en: Dictionary = {
     eyebrow: "Data collection",
     title: "ARGUS",
     expansion: "Autonomous Reconnaissance Ground Utilization System",
-    lead: "ARGUS is our currently deployed data collection platform: a ground vehicle that travels approved routes, recording georeferenced image data along with climate, air, light and audio readings beneath the canopy.",
+    lead: "ARGUS is our currently deployed data collection platform: a ground vehicle that travels approved routes, recording georeferenced image data along with climate, air, light and audio readings directly on the area.",
     contextTitle: "A tool, not the purpose",
     contextBody:
       "ARGUS is one instrument within the wider Artemis ecosystem. The core of our work is the data itself: recording it, analysing it, making it comparable. ARGUS is how that data arises today — analysis is deliberately kept separate, so further collection methods can be added.",
@@ -764,7 +764,7 @@ const en: Dictionary = {
       { label: "Field tests", state: "Next", body: "Reliability and real deployment are being tested: vehicle, sensors, data pipeline and procedure." },
     ],
     ctaTitle: "Questions about the system?",
-    ctaBody: "Whether you manage land, work in research, or are simply curious about what we are building — do get in touch.",
+    ctaBody: "If you are curious about how we record and analyse data, do get in touch.",
     ctaButton: "Contact us",
   },
 
