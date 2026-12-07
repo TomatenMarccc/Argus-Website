@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "News | Artemis Civil Systems",
     description:
-      "Entwicklungen, Meilensteine und Einblicke aus unserer Arbeit an Umwelt- und Lebensraumdaten.",
+      "Entwicklungen, Meilensteine und Einblicke aus unserer Arbeit am Monitoring von Wald- und Naturflächen.",
     type: "website",
     url: "/news",
   },

@@ -45,6 +45,10 @@ function unverified(note: string): Provenance {
 }
 
 export const photos = {
+  /* Not rendered anywhere at the moment: both nature photographs are held
+     back until their licence is established. The hero uses a hand-drawn
+     illustration instead (components/illustrations/NatureScene.tsx). The files
+     stay here so they can be put back the moment the rights are clear. */
   waldHero: {
     base: "/images/photos/wald-hero",
     widths: [800, 1200, 1600],

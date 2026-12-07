@@ -9,19 +9,19 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: {
-    default: "Artemis Civil Systems — Umwelt- und Lebensraumdaten",
+    default: "Artemis Civil Systems — Technologie für Umweltmonitoring",
     template: `%s | ${company.name}`,
   },
   description:
-    "Artemis Civil Systems entwickelt Systeme zur Erfassung und Auswertung von Umwelt- und Lebensraumdaten — damit Veränderungen in Lebensräumen früh sichtbar werden.",
+    "Artemis Civil Systems entwickelt Technologie für das Monitoring von Wald- und Naturflächen — damit Veränderungen früh sichtbar werden.",
   applicationName: company.name,
   authors: [{ name: company.name, url: "/" }],
   creator: company.name,
   publisher: company.name,
   keywords: [
     "Artemis Civil Systems",
-    "Umweltdaten",
-    "Lebensraumdaten",
+    "Umweltmonitoring",
+    "Naturflächen",
     "Environmental Monitoring",
     "Waldmonitoring",
     "Biodiversität",
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Artemis Civil Systems — Umwelt- und Lebensraumdaten",
+    title: "Artemis Civil Systems — Natur messbar machen",
     description:
-      "Wir erfassen und erschließen Umweltdaten — dort, wo der Lebensraum ist.",
+      "Technologie für das Monitoring von Wald- und Naturflächen.",
     type: "website",
     locale: "de_DE",
     alternateLocale: ["en_GB"],
@@ -61,8 +61,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Artemis Civil Systems — Umwelt- und Lebensraumdaten",
-    description: "Umwelt- und Lebensraumdaten, erfasst wo sie entstehen.",
+    title: "Artemis Civil Systems — Natur messbar machen",
+    description: "Technologie für das Monitoring von Wald- und Naturflächen.",
     images: ["/images/og.jpg"],
   },
 };

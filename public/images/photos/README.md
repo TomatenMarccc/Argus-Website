@@ -7,22 +7,32 @@ nachvollziehbar, was wir verwenden dürfen.
 
 ## Aktueller Stand
 
-| Datei | Motiv | Herkunft | Lizenz |
-|---|---|---|---|
-| `argus-wald-front-*` | ARGUS frontal auf einem Waldweg | Eigenes Material | Eigene Aufnahme, uneingeschränkt nutzbar |
-| `argus-wald-seite-*` | ARGUS schräg auf Waldboden | Eigenes Material | Eigene Aufnahme, uneingeschränkt nutzbar |
-| `wald-hero-*` | Nadelwald mit Bergkulisse (Hero) | Vom Team bereitgestellt | **ungeprüft** |
-| `wald-erholung-*` | Wanderer im Laubwald | Vom Team bereitgestellt | **ungeprüft** |
+| Datei | Motiv | Herkunft | Lizenz | Im Einsatz |
+|---|---|---|---|---|
+| `argus-wald-front-*` | ARGUS frontal auf einem Waldweg | Eigenes Material | Eigene Aufnahme | ja |
+| `argus-wald-seite-*` | ARGUS schräg auf Waldboden | Eigenes Material | Eigene Aufnahme | ja |
+| `wald-hero-*` | Nadelwald mit Bergkulisse | Vom Team bereitgestellt | **ungeprüft** | **nein** |
+| `wald-erholung-*` | Wanderer im Laubwald | Vom Team bereitgestellt | **ungeprüft** | **nein** |
 
-> **Vor dem Livegang klären:** Für die beiden mit *ungeprüft* markierten Bilder
-> ist nicht belegt, woher sie stammen und unter welcher Lizenz sie genutzt
-> werden dürfen. Entweder Nachweis nachreichen (Quelle, Lizenz, ggf. nötiger
-> Bildnachweis) oder ersetzen. `photosNeedingLicenceReview()` in
-> `lib/photos.ts` gibt die betroffenen Einträge zurück.
+> **Die beiden Naturfotos sind aus der Website genommen**, bis ihre Lizenz
+> geklärt ist. Der Hero zeigt stattdessen eine selbst gezeichnete Illustration
+> (`components/illustrations/NatureScene.tsx`), die rechtlich unbedenklich ist.
+> Die Dateien bleiben liegen, damit sie sich jederzeit zurückholen lassen.
 
-Beim Foto mit den Wanderern kommt hinzu, dass Personen erkennbar sind. Ohne
-Einwilligung der Abgebildeten ist das heikel — im Zweifel durch ein Motiv ohne
-erkennbare Personen ersetzen.
+### Was zu klären ist
+
+1. Woher stammt die Datei? Intern nachfragen ist meist der schnellste Weg.
+2. Rückwärtssuche mit dem Original (Google Lens, TinEye) findet in der Regel
+   die Quelle.
+3. Je nach Ergebnis: Unsplash/Pexels sind kommerziell nutzbar; Getty, Adobe
+   Stock und Shutterstock brauchen eine gekaufte Lizenz; ein Fund aus einer
+   Bildersuche oder von einer beliebigen Website ist nicht verwendbar.
+
+Beim Wanderer-Foto kommt hinzu, dass Personen erkennbar sind. Dafür braucht es
+zusätzlich zur Bildlizenz deren Einwilligung (Recht am eigenen Bild).
+
+Ist die Lizenz belegt, in `lib/photos.ts` die Herkunft eintragen,
+`needsLicenceReview` auf `false` setzen und das Bild wieder einbinden.
 
 ## Neue Fotos hinzufügen
 

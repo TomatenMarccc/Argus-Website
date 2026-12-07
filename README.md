@@ -5,9 +5,10 @@ Router) + TypeScript + Tailwind CSS**.
 
 ## Positionierung
 
-Die Website stellt **Umwelt- und Lebensraumdaten** in den Mittelpunkt, nicht
-eine einzelne Hardwareplattform. Die inhaltliche Hierarchie der Startseite
-folgt bewusst dieser Reihenfolge:
+Artemis Civil Systems tritt als **Technologieunternehmen im Bereich
+Umweltmonitoring** auf. Slogan: **„Natur messbar machen."**
+
+Die Startseite folgt dieser Reihenfolge:
 
 1. Was wir tun: erfassen, auswerten, vergleichen, bauen
 2. Datenerfassung und die Ebenen, die zusammengehören
@@ -15,13 +16,15 @@ folgt bewusst dieser Reihenfolge:
 4. Technologie / Systeme
 5. **ARGUS** — als derzeit eingesetztes Werkzeug zur Datenerfassung
 
-Wildtierdaten sind ausdrücklich **kein** Fokus und kommen nirgends vor.
+Zwei Festlegungen, die beim Texten einzuhalten sind:
 
-ARGUS bleibt prominent sichtbar, erscheint aber überall als Instrument
-innerhalb des größeren Ökosystems, nie als Unternehmenszweck.
-
-Alle inhaltlichen Aussagen stammen aus der Executive Summary (Juli 2026) und
-dem ARGUS Platform Architecture Dokument (August 2026).
+- **Wald ist ein Beispiel, nicht der Gegenstand.** Texte sprechen von Wald-
+  **und** Naturflächen, natürlichen Lebensräumen oder Ökosystemen. Die
+  Begeisterung für den Wald bleibt sichtbar, steht aber nicht allein.
+- **Keine Zielgruppen, keine Use Cases.** Solange die Anwendungsfälle nicht
+  validiert sind, nennt die Website keine Branchen, Kundensegmente oder
+  konkreten Einsatzszenarien — nur allgemein das Monitoring von Wald- und
+  Naturflächen. Wildtierdaten sind ausdrücklich **kein** Fokus.
 
 ## Tech-Stack
 

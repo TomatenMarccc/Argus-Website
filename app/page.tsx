@@ -34,9 +34,9 @@ export default async function Home() {
         url: siteUrl.toString(),
         email: company.email,
         logo: new URL("/images/brand/logo-mark-512.webp", siteUrl).toString(),
-        slogan: "Dem Wald eine Stimme geben.",
+        slogan: "Natur messbar machen.",
         description:
-          "Artemis Civil Systems entwickelt Systeme zur Erfassung und Auswertung von Umwelt- und Lebensraumdaten.",
+          "Artemis Civil Systems entwickelt Technologie für das Monitoring von Wald- und Naturflächen.",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Stuttgart",
